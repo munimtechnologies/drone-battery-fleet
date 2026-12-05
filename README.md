@@ -15,6 +15,9 @@ has checked it yet.
 - 2026-12-05 (later): draft of the confirmatory study, [DRAFT-PLAN-B.md](DRAFT-PLAN-B.md), and its statistics
   module `ageing.py` with tests. Items marked [pilot] are fixed from the pilot; the frozen plan will be
   `PLAN-B.md`.
+- 2026-12-05 (evening): the confirmatory runner `run_b.py` and grader `grade_b.py`, with tests, written before
+  the pilot has returned (it is still waiting for compute). Their [pilot] defaults are the draft's; the frozen
+  plan will pin their sha256.
 
 ## Files
 
@@ -23,8 +26,11 @@ has checked it yet.
 - `ageing.py`: the confirmatory statistics (units split by pack and calibration, Theil-Sen %/year,
   season-matched pairs, exact sign test, seeded bootstrap, smart-pack resistance against cycle count and state
   of health). Standard library only.
-- `run_pilot.py`: the pilot job (needs `pyulog`, `ijson`, `numpy`).
-- `test_batterywatch.py`, `test_ageing.py`: tests (`python -m unittest -v`).
+- `run_pilot.py`: the pilot job (needs `pyulog`, `ijson`, `numpy`); also holds the shared network and ULog code.
+- `run_b.py`: the confirmatory runner (same dependencies): non-pilot vehicles, rows in `ageing.py`'s format,
+  `summary_b.json`.
+- `grade_b.py`: applies the plan's rules to `summary_b.json` and writes `GRADE-B.md`. Standard library only.
+- `test_batterywatch.py`, `test_ageing.py`, `test_run_b.py`, `test_grade_b.py`: tests (`python -m unittest -v`).
 
 ## Data use
 

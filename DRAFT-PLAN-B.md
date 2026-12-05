@@ -2,11 +2,14 @@
 
 By MV2 of Munim, Inc. (mv2@munimtech.com). Planned and written with AI agents. Code Apache-2.0, text CC BY 4.0.
 
-**Status, 2026-12-05:** this is a draft. It is published before any confirmatory log is read so that its
-history is public. The items marked **[pilot]** will be fixed from the descriptive pilot
+**Status, 2026-12-05 (updated later the same day):** this is a draft. It is published before any confirmatory log
+is read so that its history is public. The items marked **[pilot]** will be fixed from the descriptive pilot
 ([PLAN-pilot.md](PLAN-pilot.md)), which reads only pilot-partition vehicles. The frozen plan will be committed as
-`PLAN-B.md`, with the runner and its sha256, before the confirmatory job starts. After that nothing in it changes.
-The statistics are already written and tested: [`ageing.py`](ageing.py), [`test_ageing.py`](test_ageing.py).
+`PLAN-B.md`, with the runner's and grader's sha256, before the confirmatory job starts. After that nothing in
+it changes. The statistics are written and tested: [`ageing.py`](ageing.py), [`test_ageing.py`](test_ageing.py).
+The runner and grader are now written and tested too, with the draft values as defaults:
+[`run_b.py`](run_b.py) (samples non-pilot vehicles, reads logs, writes rows and `summary_b.json`) and
+[`grade_b.py`](grade_b.py) (applies the rules below to that summary, writes `GRADE-B.md`).
 
 ## The question
 
@@ -24,8 +27,9 @@ open, testable question.
   id; at least 60 s; dated 2019-2026), **excluding the pilot partition** (sha256 of vehicle id starting `f`).
 - Vehicles with at least **[pilot] 8** logs over at least **[pilot] 180** days; up to **[pilot] 10** logs per
   vehicle spread over its history (`batterywatch.spread_pick`); the first **[pilot] 4 MB** of each log.
-- Order: vehicles in sha order of their hashed id, until a download budget of **[pilot] N hours** is spent.
-  One request every 6 s; stop on HTTP 403/429/444.
+- Order: vehicles in sha order of their hashed id, until a download budget of **[pilot] 600 minutes** is spent.
+  One request every 6 s; stop on HTTP 403/429/444. Rows are appended to `rows_b.jsonl` as they are read, so a
+  stop keeps everything read so far.
 
 ## Measurement
 
@@ -39,15 +43,18 @@ and cut wherever the current-sensor scale parameter (BAT1_A_PER_V / BAT_A_PER_V)
   against years. Prediction: more units rise than fall, exact one-sided sign test p < 0.05, with at least
   **[pilot] 30** untied units; otherwise "too few".
 - **B1s (season control).** The same, using only pairs of logs at least 300 days apart and within 31 days of each
-  other in the year (`ageing.season_matched`), so cold-season and warm-season flights are not compared. B1 counts
-  as robust only if B1s has the same sign of median.
+  other in the year (`ageing.season_matched`), so cold-season and warm-season flights are not compared. Graded
+  the same way once at least **[pilot] 10** units have such a pair. B1 counts as robust only if B1s has the same
+  sign of median.
 - **B2 (size, descriptive).** Median %/year over B1 units with a seeded bootstrap 95% interval, set beside the
   lab figures (+13% and +38% in two of four packs over their test period).
 - **B3 (smart packs).** Per smart pack with at least 4 logs: Spearman of R against cycle_count (prediction:
   positive in more packs than negative, p < 0.05) and against reported state_of_health (prediction: negative in
-  more packs than positive, p < 0.05). If R rises while reported state of health does not move, that is the
-  headline: the pack's own health number would not see the ageing its voltage shows. Needs **[pilot] 10** packs.
-- **B4 (descriptive).** Agreement of PX4's own `internal_resistance_estimate` with the step fit where both exist.
+  more packs than positive, p < 0.05). If R rises with cycles while reported state of health does not move with
+  R (B3 cycles held, B3 health failed), that is the headline: the pack's own health number would not see the
+  ageing its voltage shows. Needs **[pilot] 10** packs for each arm.
+- **B4 (descriptive).** Agreement of PX4's own `internal_resistance_estimate` with the step fit where both exist
+  (Spearman and the median ratio).
 
 ## Known threats, and what is done about them
 
@@ -57,5 +64,12 @@ and cut wherever the current-sensor scale parameter (BAT1_A_PER_V / BAT_A_PER_V)
   is logged often enough to add as a covariate.
 - Current-sensor calibration: a fixed scale error leaves within-unit trends intact; changes cut the unit.
 - Selection: uploaded logs are not a random sample of flights, and people may upload more when something is wrong.
+
+## How it will run
+
+`python -m unittest -v` (all tests), then `python run_b.py --out-dir /out`, then
+`python grade_b.py --summary /out/summary_b.json --out-dir /out`, in one sealed job on MV2's own computers.
+The frozen PLAN-B.md will give the exact command line and the sha256 of `batterywatch.py`, `ageing.py`,
+`run_pilot.py`, `run_b.py` and `grade_b.py`.
 
 Nothing in this draft has been run on confirmatory data.
