@@ -1,0 +1,8 @@
+# drone-battery-fleet confirmatory study B (PLAN-B.md, frozen 2026-12-08; code pinned at 2f1a793). The ONLY review.px4.io client.
+pip install --no-cache-dir "pyulog>=1.0,<2" "ijson>=3,<4" "numpy<3"
+python wait_url.py 150 https://raw.githubusercontent.com/munimtechnologies/drone-battery-fleet/main/PLAN-B.md PLAN-B.md
+python fetch_frozen.py munimtechnologies/drone-battery-fleet 2f1a793534384f77a722d6f1c751386020206b4b batterywatch.py run_pilot.py ageing.py run_b.py grade_b.py test_batterywatch.py test_ageing.py test_run_b.py test_grade_b.py PLAN-pilot.md DRAFT-PLAN-B.md
+python -m unittest -v test_batterywatch test_ageing test_run_b test_grade_b test_sensitivity_b
+python -u run_b.py --out-dir @OUT@ --budget-min 540
+python grade_b.py --summary @OUT@/summary_b.json --out-dir @OUT@
+python sensitivity_b.py --rows @OUT@/rows_b.jsonl --out @OUT@/sensitivity_b.json
