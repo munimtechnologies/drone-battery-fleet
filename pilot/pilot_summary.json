@@ -1,0 +1,193 @@
+{
+ "run_pilot": "0.1.0",
+ "batterywatch": "0.1.0",
+ "started": "2026-12-07T13:08:05Z",
+ "args": {
+  "out_dir": "/out",
+  "vehicles": 25,
+  "per_vehicle": 6,
+  "read_bytes": 4000000,
+  "delay": 6.0,
+  "budget_min": 80
+ },
+ "ok": true,
+ "dbinfo": {
+  "entries": 500143,
+  "eligible_logs": 249960
+ },
+ "vehicles": 31587,
+ "pilot_vehicles": 1906,
+ "summary": {
+  "vehicles_picked": 25,
+  "logs_attempted": 150,
+  "logs_read": 150,
+  "logs_with_battery_status": 127,
+  "logs_with_valid_fit": 58,
+  "fit_failure_reasons": {
+   "no load step": 49,
+   "current range too small": 16,
+   "no valid samples": 1,
+   "too few samples": 3
+  },
+  "r_cell_mohm_quartiles": [
+   2.87,
+   4.61,
+   10.2
+  ],
+  "logs_with_smart_battery_fields": 2,
+  "cycle_count_range": [
+   44.0,
+   87.0
+  ],
+  "logs_with_px4_estimate": 18,
+  "px4_vs_fit_spearman": 0.814,
+  "px4_vs_fit_n": 8,
+  "fit_vs_step_spearman": 0.716,
+  "fit_vs_step_n": 42,
+  "vehicles_with_trend": 10,
+  "vehicles_trend_positive": 4,
+  "per_vehicle": {
+   "f035f551c353": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f04b6d3ac5b9": {
+    "logs_read": 6,
+    "logs_with_r": 4,
+    "r_cell_median_mohm": 4.22,
+    "span_days": 581,
+    "spearman_r_vs_day": -0.8,
+    "theil_sen_pct_per_year": -132.9
+   },
+   "f0515da6bdfb": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f053b3e9cbe5": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f05529999755": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 1.26,
+    "span_days": 130,
+    "spearman_r_vs_day": 0.058,
+    "theil_sen_pct_per_year": 89.0
+   },
+   "f05c0af4d712": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f05dad7ab357": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f069d89b64b8": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 4.71,
+    "span_days": 1937,
+    "spearman_r_vs_day": 0.377,
+    "theil_sen_pct_per_year": 1.5
+   },
+   "f06ca97a38be": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f0954ccb2c35": {
+    "logs_read": 6,
+    "logs_with_r": 1
+   },
+   "f095bad70da5": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 4.54,
+    "span_days": 113,
+    "spearman_r_vs_day": 0.116,
+    "theil_sen_pct_per_year": 6.0
+   },
+   "f0a24113ce58": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 34.83,
+    "span_days": 685,
+    "spearman_r_vs_day": 0.563,
+    "theil_sen_pct_per_year": 3.6
+   },
+   "f0ad0f2e6534": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 3.45,
+    "span_days": 390,
+    "spearman_r_vs_day": -0.754,
+    "theil_sen_pct_per_year": -582.3
+   },
+   "f0c0e3afd811": {
+    "logs_read": 6,
+    "logs_with_r": 1
+   },
+   "f0c3bd80648f": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f0c4ba162539": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f0cc6124e706": {
+    "logs_read": 6,
+    "logs_with_r": 3,
+    "r_cell_median_mohm": 28.68,
+    "span_days": 24,
+    "spearman_r_vs_day": -0.866,
+    "theil_sen_pct_per_year": -44.5
+   },
+   "f0d1cf3105ab": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f0e923e66c35": {
+    "logs_read": 6,
+    "logs_with_r": 2
+   },
+   "f0f5036ce036": {
+    "logs_read": 6,
+    "logs_with_r": 5,
+    "r_cell_median_mohm": 4.96,
+    "span_days": 106,
+    "spearman_r_vs_day": -0.707,
+    "theil_sen_pct_per_year": -507.1
+   },
+   "f103062bc62c": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 6.2,
+    "span_days": 275,
+    "spearman_r_vs_day": -0.116,
+    "theil_sen_pct_per_year": -200.0
+   },
+   "f10fafb0eed3": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f122c3780a12": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f13df3bc8aae": {
+    "logs_read": 6,
+    "logs_with_r": 0
+   },
+   "f14b713e3563": {
+    "logs_read": 6,
+    "logs_with_r": 6,
+    "r_cell_median_mohm": 1.7,
+    "span_days": 109,
+    "spearman_r_vs_day": -0.522,
+    "theil_sen_pct_per_year": -213.1
+   }
+  }
+ },
+ "finished": "2026-12-07T13:26:11Z"
+}

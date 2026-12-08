@@ -1,0 +1,66 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "drone-battery-pilot-v3",
+ "id": "a3d264a0bbe6",
+ "field": "robotics-hardware",
+ "run": "20261207T081216Z-robotics-hardware",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-07T13:04:57.410110+00:00",
+ "finished_at": "2026-12-07T13:27:23.570849+00:00",
+ "duration_seconds": 1346,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 150.0
+ },
+ "peak_memory_gb": 0.21,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install --no-cache-dir \"pyulog>=1.0,<2\" \"ijson>=3,<4\" \"numpy<3\"",
+   "exit": 0,
+   "seconds": 24
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_frozen.py munimtechnologies/drone-battery-fleet 2f1a793534384f77a722d6f1c751386020206b4b batterywatch.py test_batterywatch.py run_pilot.py PLAN-pilot.md",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_batterywatch",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python -u run_pilot.py --out-dir /out",
+   "exit": 0,
+   "seconds": 1086
+  }
+ ],
+ "out_files": [
+  "index_counts.json",
+  "pilot_rows.jsonl",
+  "pilot_summary.json"
+ ],
+ "out_files_total": 3,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 132, \"status\": \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 133, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 134, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 135, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 136, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 137, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 138, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 139, \"status\": \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 140, \"status\": \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 141, \"status\": \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 142, \"status\": \"ok\", \"fit\": null, \"r_cell\": null}\n{\"n\": 143, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 144, \"status\": \"ok\", \"fit\": false, \"r_cell\": null}\n{\"n\": 145, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.00248}\n{\"n\": 146, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.00185}\n{\"n\": 147, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.00156}\n{\"n\": 148, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.00078}\n{\"n\": 149, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.00231}\n{\"n\": 150, \"status\": \"ok\", \"fit\": true, \"r_cell\": 0.0009}\n{\"ok\": true, \"logs_read\": 150, \"valid_fit\": 58, \"smart\": 2, \"stopped\": null}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261207T081216Z-robotics-hardware\\jobs)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-drone-battery-pilot, kept for later jobs)"
+ },
+ "note": ""
+}

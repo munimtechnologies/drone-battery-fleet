@@ -1,0 +1,51 @@
+{
+ "dbinfo": {
+  "entries": 500143,
+  "eligible_logs": 249960
+ },
+ "vehicles": 31587,
+ "longitudinal": {
+  "n>=5,span>=30d": {
+   "vehicles": 6930,
+   "outside_pilot": 6502,
+   "logs": 173664
+  },
+  "n>=8,span>=90d": {
+   "vehicles": 3854,
+   "outside_pilot": 3614,
+   "logs": 132156
+  },
+  "n>=10,span>=180d": {
+   "vehicles": 2345,
+   "outside_pilot": 2197,
+   "logs": 99096
+  },
+  "n>=20,span>=365d": {
+   "vehicles": 755,
+   "outside_pilot": 705,
+   "logs": 54197
+  }
+ },
+ "mav_type_of_vehicles_n>=8_span>=90d": {
+  "Quadrotor": 2332,
+  "VTOL Standard": 318,
+  "Fixed Wing": 357,
+  "Generic": 7,
+  "Tiltrotor VTOL": 87,
+  "Hexarotor": 360,
+  "Octorotor": 204,
+  "Normal helicopter with tail rotor": 31,
+  "Quad-rotor VTOL (Tailsitter)": 26,
+  "Ground Rover": 26,
+  "Coaxial helicopter": 36,
+  "VTOL Tailsitter": 4,
+  "VTOL reserved 4": 2,
+  "Submarine": 1,
+  "unknown type": 8,
+  "Two-rotor VTOL (Tailsitter)": 40,
+  "Surface Vessel, Boat, Ship": 4,
+  "VTOL reserved 3": 1,
+  "Tricopter": 9,
+  "Free balloon, uncontrolled": 1
+ }
+}
