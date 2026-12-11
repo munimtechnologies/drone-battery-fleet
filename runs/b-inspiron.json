@@ -1,0 +1,55 @@
+{
+ "name": "drone-battery-b-inspiron",
+ "host": "inspiron",
+ "runtime": "venv",
+ "python": "3.12.16",
+ "started_utc": "2026-12-09T10:45:49Z",
+ "finished_utc": "2026-12-09T19:53:30Z",
+ "exit_codes": [
+  {
+   "step": 1,
+   "rc": 0,
+   "cmd": "pip install --no-cache-dir \"pyulog>=1.0,<2\" \"ijson>=3,<4\" \"numpy<3\""
+  },
+  {
+   "step": 2,
+   "rc": 0,
+   "cmd": "python wait_url.py 150 https://raw.githubusercontent.com/munimtechnologies/drone-battery-fleet/main/PLAN-B.md PLAN-B.md"
+  },
+  {
+   "step": 3,
+   "rc": 0,
+   "cmd": "python fetch_frozen.py munimtechnologies/drone-battery-fleet 2f1a793534384f77a722d6f1c751386020206b4b batterywatch.py run_pilot.py ageing.py run_b.py grade_b.py test_batterywatch.py test_ageing.py test_run_b.py test_grade_b.py PLAN-pilot.md DRAFT-PLAN-B.md"
+  },
+  {
+   "step": 4,
+   "rc": 0,
+   "cmd": "python -m unittest -v test_batterywatch test_ageing test_run_b test_grade_b test_sensitivity_b"
+  },
+  {
+   "step": 5,
+   "rc": 0,
+   "cmd": "python -u run_b.py --out-dir /home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out --budget-min 540"
+  },
+  {
+   "step": 6,
+   "rc": 0,
+   "cmd": "python grade_b.py --summary /home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out/summary_b.json --out-dir /home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out"
+  },
+  {
+   "step": 7,
+   "rc": 0,
+   "cmd": "python sensitivity_b.py --rows /home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out/rows_b.jsonl --out /home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out/sensitivity_b.json"
+  }
+ ],
+ "ok": true,
+ "tests_passed": true,
+ "source_sha256_lf": {
+  "PILOT-RESULT.md": "6d29ded5a85eb1445260275403d21668662432f034871ed9b71b58c4730e7412",
+  "PLAN-B.md": "3772b25378bc2d5f7dfc2b767b75734166d275116da982b20f218fac3b300cfb",
+  "fetch_frozen.py": "6c8cbc1c31225be50df6f9cc903995525ed98d0d64d61c09573600b9b8d9fdec",
+  "sensitivity_b.py": "e29b32268123e7039536cc4ffb8eaa470531fc5a5dbedd51c326d4a2c50a1626",
+  "test_sensitivity_b.py": "998328073e338a12ff003153ce29de7ad500a0d6abaf1ba19041000e46041c12",
+  "wait_url.py": "97b9c59dd6fa561d673f7ccf99442f30051d5d229e63bdec677223f3a4239b9e"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "grade_b": "0.1.0",
+ "ageing": "0.1.0",
+ "thresholds": {
+  "alpha": 0.05,
+  "B1_min_units": 30,
+  "B1s_min_units": 10,
+  "B3_min_packs": 10
+ },
+ "vehicles": 365,
+ "units": 650,
+ "B1": {
+  "result": "failed",
+  "units": 113,
+  "rising": 50,
+  "falling": 63,
+  "p_one_sided": 0.906200637627112,
+  "median_pct_per_year": -2.167,
+  "ci95": [
+   -9.397,
+   0.332
+  ]
+ },
+ "B1s": {
+  "result": "failed",
+  "units": 44,
+  "rising": 25,
+  "falling": 19,
+  "p_one_sided": 0.22569041619806285,
+  "median_pct_per_year": 3.925,
+  "ci95": [
+   -8.5,
+   18.817
+  ]
+ },
+ "B1_robust": "n/a",
+ "B2": {
+  "descriptive": true,
+  "median_pct_per_year": -2.167,
+  "ci95": [
+   -9.397,
+   0.332
+  ],
+  "units": 113,
+  "lab_reference": "+13% and +38% over the test period in two of four lab packs (Preprints 202610.1624)"
+ },
+ "B3_cycles": {
+  "result": "too few",
+  "packs": 0,
+  "positive_corr": 0,
+  "negative_corr": 0,
+  "p_one_sided": 1.0
+ },
+ "B3_soh": {
+  "result": "too few",
+  "packs": 0,
+  "negative_corr": 0,
+  "positive_corr": 0,
+  "p_one_sided": 1.0
+ },
+ "B3_headline": "too few",
+ "B4": {
+  "n": 280,
+  "spearman": 0.59,
+  "median_ratio_px4_over_fit": 0.889
+ },
+ "read": {
+  "logs_attempted": 3575,
+  "logs_read": 3575,
+  "logs_with_valid_fit": 1540,
+  "logs_with_r_cell": 1540,
+  "logs_with_smart_fields": 57,
+  "fit_failure_reasons": {
+   "no load step": 1247,
+   "no valid samples": 206,
+   "current range too small": 303,
+   "implausible resistance": 60,
+   "no battery_status": 215,
+   "too few samples": 4
+  },
+  "vehicles_attempted": 365
+ }
+}

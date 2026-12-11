@@ -1,0 +1,8040 @@
+{
+ "run_b": "0.1.0",
+ "run_pilot": "0.1.0",
+ "batterywatch": "0.1.0",
+ "ageing": "0.1.0",
+ "started": "2026-12-09T10:48:10Z",
+ "args": {
+  "out_dir": "/home/sheehan/mv2-robo-jobs/drone-battery-b-inspiron/out",
+  "min_logs": 8,
+  "min_span": 180,
+  "per_vehicle": 10,
+  "max_vehicles": 0,
+  "read_bytes": 4000000,
+  "delay": 6.0,
+  "budget_min": 540.0
+ },
+ "ok": true,
+ "dbinfo": {
+  "entries": 500917,
+  "eligible_logs": 250378
+ },
+ "vehicles": 31640,
+ "vehicles_eligible": 2528,
+ "logs_planned": 24791,
+ "stopped": "budget",
+ "read": {
+  "logs_attempted": 3575,
+  "logs_read": 3575,
+  "logs_with_valid_fit": 1540,
+  "logs_with_r_cell": 1540,
+  "logs_with_smart_fields": 57,
+  "fit_failure_reasons": {
+   "no load step": 1247,
+   "no valid samples": 206,
+   "current range too small": 303,
+   "implausible resistance": 60,
+   "no battery_status": 215,
+   "too few samples": 4
+  },
+  "vehicles_attempted": 365
+ },
+ "B4": {
+  "n": 280,
+  "spearman": 0.59,
+  "median_ratio_px4_over_fit": 0.889
+ },
+ "summary": {
+  "ageing": "0.1.0",
+  "vehicles": 365,
+  "units": 650,
+  "B1": {
+   "units": 122,
+   "sign": {
+    "positive": 50,
+    "negative": 63,
+    "n": 113,
+    "p_one_sided": 0.906200637627112,
+    "p_two_sided": 0.2588620001653153
+   },
+   "median_pct_per_year": -2.167,
+   "ci95": [
+    -9.397,
+    0.332
+   ]
+  },
+  "B1s": {
+   "units": 46,
+   "sign": {
+    "positive": 25,
+    "negative": 19,
+    "n": 44,
+    "p_one_sided": 0.22569041619806285,
+    "p_two_sided": 0.4513808323961257
+   },
+   "median_pct_per_year": 3.925,
+   "ci95": [
+    -8.5,
+    18.817
+   ]
+  },
+  "B3": {
+   "packs": 16,
+   "r_vs_cycles": {
+    "packs": 0,
+    "sign": {
+     "positive": 0,
+     "negative": 0,
+     "n": 0,
+     "p_one_sided": 1.0,
+     "p_two_sided": 1.0
+    }
+   },
+   "r_vs_soh": {
+    "packs": 0,
+    "sign": {
+     "positive": 0,
+     "negative": 0,
+     "n": 0,
+     "p_one_sided": 1.0,
+     "p_two_sided": 1.0
+    }
+   }
+  },
+  "per_unit": {
+   "001cea3a3422|cells=12#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -41.298,
+     "span_days": 225
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "001cea3a3422|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#2": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#3": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#4": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0051b67b547c|cells=6#5": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "005be4ecd762|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 24.481,
+     "span_days": 603
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 10,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "00822973c50c|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 27.016,
+     "span_days": 211
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "008cc5fef6fd|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "008cc5fef6fd|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "008cc5fef6fd|cells=4#2": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": -96.513,
+     "span_days": 363
+    },
+    "season": {
+     "pairs": 4,
+     "pct_per_year": -53.951
+    },
+    "health": null
+   },
+   "00a4c0fb3d1e|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "00a4c0fb3d1e|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "00e894fd356c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": null,
+     "span_days": 0,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "011979300a50|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -24.062,
+     "span_days": 201
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "011979300a50|cells=4#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "011979300a50|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "011979300a50|cells=3#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "012076853184|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 17.097,
+     "span_days": 468
+    },
+    "season": {
+     "pairs": 10,
+     "pct_per_year": 33.555
+    },
+    "health": null
+   },
+   "012272a66df7|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "012272a66df7|cells=6#1": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -55.035,
+     "span_days": 132
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "012272a66df7|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "012272a66df7|cells=7#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "013670ab4587|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0177a4a43f31|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -9.078,
+     "span_days": 322
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "017a80fec29c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "017a80fec29c|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -23.608,
+     "span_days": 122
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "017b0f177295|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "018493a17079|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": null,
+     "span_days": 33,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "018493a17079|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "019dad7c6533|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "019dad7c6533|cells=4#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "022c0aaf215f|sn=6b86b273ff#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 97.791,
+     "span_days": 314
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 9,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "022c0aaf215f|cells=12#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02464aef5135|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 98.88,
+     "span_days": 287
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02547f5a03ba|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02547f5a03ba|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "026042c61457|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02701ada5192|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02701ada5192|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02cf663f888d|cells=14#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -2.935,
+     "span_days": 386
+    },
+    "season": {
+     "pairs": 7,
+     "pct_per_year": -3.12
+    },
+    "health": null
+   },
+   "02cfc0c41e63|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02cfc0c41e63|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02cfc0c41e63|cells=4#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02cfc0c41e63|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02e294181d3d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02e5c5228eb1|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -98.818,
+     "span_days": 607
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "02e7121c7531|cells=4#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -69.97,
+     "span_days": 540
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03114046039e|cells=4#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03114046039e|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 64,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "032939757a25|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03322d8fa186|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0332a24ef24c|cells=2#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 42.099,
+     "span_days": 337
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 31.017
+    },
+    "health": null
+   },
+   "0332a24ef24c|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037a1ead8219|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037a1ead8219|cells=6#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037a1ead8219|cells=6#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037a1ead8219|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037bd176b692|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "037bd176b692|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03888c0bf4e7|cells=3#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -13.559,
+     "span_days": 928
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03b32480d696|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -1.904,
+     "span_days": 332
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03b32480d696|cells=3#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03cbc55d0622|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03cbc55d0622|cells=4#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03f57bd65af7|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 16.754,
+     "span_days": 603
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03f5e243217c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 180.219,
+     "span_days": 150
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03fac04a2544|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "03fac04a2544|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "042c6c69f542|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04381e14256b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "045c3f78c51d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "045c3f78c51d|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04722ecdac66|cells=12#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 6.642,
+     "span_days": 385
+    },
+    "season": {
+     "pairs": 6,
+     "pct_per_year": 17.395
+    },
+    "health": null
+   },
+   "04722ecdac66|cells=13#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04a94da41457|cells=8#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -38.904,
+     "span_days": 249
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04aa67817b02|cells=3#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -57.248,
+     "span_days": 620
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04aa67817b02|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04aa67817b02|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04aa67817b02|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04efdcf23959|cells=8#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": null,
+     "span_days": 63,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04efdcf23959|cells=8#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04fea692c12b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -2.35,
+     "span_days": 309
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04fea692c12b|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04fea692c12b|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "04fea692c12b|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0516d7a04531|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 2,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "0520ae21c61a|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 30.677,
+     "span_days": 334
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "052a93fb95d0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "052a93fb95d0|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0530efb4cd04|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "054359d7eb07|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "054359d7eb07|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0544d5a80210|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 148.583,
+     "span_days": 184
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05562a89163a|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05562a89163a|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05562a89163a|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0567eb46cecb|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0593e86d832b|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -14.566,
+     "span_days": 341
+    },
+    "season": {
+     "pairs": 4,
+     "pct_per_year": -14.566
+    },
+    "health": null
+   },
+   "05a25ee63ae4|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05a25ee63ae4|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05e8d9503c55|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05e8d9503c55|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05e8d9503c55|cells=1#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05f2daa7f8a6|cells=8#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "05fd612a5d2b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -5.392,
+     "span_days": 261
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0613960b41ec|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -22.401,
+     "span_days": 243
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "06171be22898|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 68,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "061b73e9a5d0|cells=1#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "061b73e9a5d0|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "061b73e9a5d0|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "061b73e9a5d0|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "061b73e9a5d0|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0627993845f2|cells=5#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0627993845f2|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "062e40a52828|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 84,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "062e40a52828|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "062e40a52828|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0645631254b0|cells=4#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 2.916,
+     "span_days": 335
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 80.139
+    },
+    "health": null
+   },
+   "064941add475|cells=1#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "064941add475|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "064941add475|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0658ad881ace|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "06593f090a2e|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 28.17,
+     "span_days": 399
+    },
+    "season": {
+     "pairs": 6,
+     "pct_per_year": 49.98
+    },
+    "health": null
+   },
+   "06656a60c48c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "066f02a12083|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "067307ce0adc|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "068a96ee8eb5|cells=3#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -89.605,
+     "span_days": 185
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "06c612ece81c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "06cf7b0901c4|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "070c46dd6232|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "070c46dd6232|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0725d8ad3eef|cells=6#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0729599967dc|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -17.576,
+     "span_days": 189
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "076caa235f75|cells=13#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "076caa235f75|cells=12#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -8.794,
+     "span_days": 282
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "079239091381|cells=14#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "079239091381|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "079c8cc35922|cells=6#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07a8c62d733d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -46.27,
+     "span_days": 308
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07a8c62d733d|cells=3#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07b84ec6fba0|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07b84ec6fba0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07d1bf1f40eb|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -40.177,
+     "span_days": 476
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07d7afb8a4d2|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07f5f53de9d2|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07f5f53de9d2|cells=1#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "07f813c57117|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 37.976,
+     "span_days": 252
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "08125dd8338e|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -12.739,
+     "span_days": 820
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "08171b14720c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "08171b14720c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "08171b14720c|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0817b4bbfab4|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0838c3316bd4|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": null,
+     "span_days": 33,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0865d922e4e9|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0865d922e4e9|cells=12#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0897be1474ba|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -23.374,
+     "span_days": 694
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "08d6716dee03|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "090ee816ceb3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "090ee816ceb3|cells=6#1": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 3,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0911c182775a|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0911c182775a|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "093840e76d80|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "093840e76d80|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "093840e76d80|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "093840e76d80|cells=6#2": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "094cc3197881|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 29.067,
+     "span_days": 366
+    },
+    "season": {
+     "pairs": 4,
+     "pct_per_year": 27.938
+    },
+    "health": null
+   },
+   "094cc3197881|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0967a1092e78|sn=6b86b273ff#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 1,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "0967a1092e78|cells=12#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -78.479,
+     "span_days": 211
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09949cedd9a3|cells=13#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -1.984,
+     "span_days": 222
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09a97fa4ef77|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09a97fa4ef77|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09b056442c95|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09b056442c95|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c122951176|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c122951176|cells=6#1": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 8.467,
+     "span_days": 147
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c122951176|cells=14#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c322acc29b|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c322acc29b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c322acc29b|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c322acc29b|cells=7#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "09c322acc29b|cells=1#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a0acc66424f|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a0acc66424f|cells=1#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a0acc66424f|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a19d648fa24|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a19d648fa24|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a2c545c1613|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a2c545c1613|cells=12#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -31.881,
+     "span_days": 263
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a34d80f0698|cells=3#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a34d80f0698|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a34d80f0698|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a399df1d41b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -18.407,
+     "span_days": 330
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0a4048715fd7|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ad0840b096a|cells=3#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 3.022,
+     "span_days": 943
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0adc93ef6326|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ae010d31b38|cells=4#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0aecd152f1bb|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0afecd2b2c35|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0afecd2b2c35|sn=dac53c17c2#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 0,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "0b023195389f|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b131079d1ff|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b1ae4cfd335|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b1ae4cfd335|cells=14#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b33518c36d0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 0.0,
+     "span_days": 370
+    },
+    "season": {
+     "pairs": 16,
+     "pct_per_year": 5.437
+    },
+    "health": null
+   },
+   "0b498f772328|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b5302870be0|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b5c205239f4|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b6d8d7f042c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b6d8d7f042c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b73a59d8c6e|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b8b9b33f7c2|cells=4#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -4.312,
+     "span_days": 499
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": -5.513
+    },
+    "health": null
+   },
+   "0b8b9b33f7c2|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0b91e19390d9|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 21,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bb7d06acf14|cells=3#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bb7d06acf14|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -9.192,
+     "span_days": 373
+    },
+    "season": {
+     "pairs": 8,
+     "pct_per_year": -18.707
+    },
+    "health": null
+   },
+   "0bc14136a7cc|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bc14136a7cc|cells=14#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -35.701,
+     "span_days": 168
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bd30a19640f|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 18.817
+    },
+    "health": {
+     "logs_with_r": 4,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "0bd30a19640f|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bfa161f9db9|cells=12#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 60.895,
+     "span_days": 615
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bfabe36ac96|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bfabe36ac96|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0bfad1ffc45f|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0c0a5768f6c9|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0c141db9ab50|cells=4#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -9.602,
+     "span_days": 780
+    },
+    "season": {
+     "pairs": 14,
+     "pct_per_year": -11.167
+    },
+    "health": null
+   },
+   "0c1ea6d09184|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0c1ea6d09184|cells=3#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": null,
+     "span_days": 20,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0c20cad58dd6|cells=8#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0c6176b05622|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 124.343,
+     "span_days": 352
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 28.011
+    },
+    "health": null
+   },
+   "0c9986d63fce|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -68.72,
+     "span_days": 229
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0cb020166a54|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 46.486,
+     "span_days": 468
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ccdcc444ff1|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0cd1d981238d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0cd44ccd1976|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0cd44ccd1976|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ce9d5ddea23|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ce9d5ddea23|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0cf1ab541092|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": -80.233,
+     "span_days": 256
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d3ed3305505|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 92,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d695746c86a|cells=12#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 34.651,
+     "span_days": 686
+    },
+    "season": {
+     "pairs": 4,
+     "pct_per_year": 62.589
+    },
+    "health": null
+   },
+   "0d6d07a09ca3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -52.741,
+     "span_days": 207
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d724af9c162|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 10.531,
+     "span_days": 698
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 9,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "0d724af9c162|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d86dfc9aac3|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d8aec9b2c97|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0d8aec9b2c97|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0da7a78155a5|cells=12#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0dad532bac27|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0dbb8a330d70|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0dbb8a330d70|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0dcbdfdfb97d|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0dcbdfdfb97d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": null,
+     "span_days": 87,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e23d76ff943|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e3b822fc37f|cells=4#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -73.918,
+     "span_days": 238
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e526e3f4ccb|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -22.016,
+     "span_days": 335
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 0.0
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#3": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#4": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e634334ca19|cells=4#5": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e6c071b9045|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e6c071b9045|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e6c071b9045|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e7358b1e06c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 28,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e7358b1e06c|cells=6#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e7358b1e06c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e80887c72b0|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 51,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e84e437cd30|cells=4#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e8da067e184|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0e8da067e184|cells=3#1": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 64,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ec4564c345b|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0ec4564c345b|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 19,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0edb5d228ad5|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0efefcf9aecb|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 35.509,
+     "span_days": 475
+    },
+    "season": {
+     "pairs": 8,
+     "pct_per_year": -56.88
+    },
+    "health": null
+   },
+   "0f0a90818647|cells=3#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 0.0,
+     "span_days": 370
+    },
+    "season": {
+     "pairs": 21,
+     "pct_per_year": -19.749
+    },
+    "health": null
+   },
+   "0f584a300e1e|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0f584a300e1e|cells=12#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0f584a300e1e|cells=12#2": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0f584a300e1e|cells=12#3": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0f584a300e1e|cells=12#4": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0f5bcdc7de02|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fc031cd09ef|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fc031cd09ef|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fc031cd09ef|cells=6#2": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fc53a46fc10|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fc53a46fc10|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fd881b14fe3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 27,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fd881b14fe3|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0fec686bb79a|cells=1#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0feeccab37c6|cells=11#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0feeccab37c6|cells=13#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "0feeccab37c6|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1024e2c791f7|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": -14.585
+    },
+    "health": null
+   },
+   "10536bf6bf98|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10536bf6bf98|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10536bf6bf98|cells=6#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 0,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "106cf43bbd27|cells=4#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 130.138,
+     "span_days": 471
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "108a30fc3aef|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "108a30fc3aef|cells=4#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "108a30fc3aef|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1092b2cbdbb0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 0.0,
+     "span_days": 281
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10cbabae5e6a|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10cbabae5e6a|cells=2#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10cbabae5e6a|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10cdbaef9672|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10cdbaef9672|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10d638e1add2|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "10d638e1add2|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": null,
+     "span_days": 28,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1107293b4eb8|cells=12#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -50.645,
+     "span_days": 218
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "113980117c22|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "115f4fe7e0f3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11ce0f0f44e3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11cfbb47a37b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11d02f5dd2cc|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11dff4805a52|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11e19f5df191|cells=3#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 785.732,
+     "span_days": 400
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11f8901e71fc|cells=12#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11f8901e71fc|cells=12#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "11f8901e71fc|cells=12#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1201727c811d|cells=4#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 0.664,
+     "span_days": 657
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12046818d36c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12051f7350c3|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12051f7350c3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 15.001,
+     "span_days": 647
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12222da82a68|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -19.601,
+     "span_days": 370
+    },
+    "season": {
+     "pairs": 8,
+     "pct_per_year": -18.093
+    },
+    "health": null
+   },
+   "1262d65acd90|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -29.083,
+     "span_days": 916
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1268b36f64bf|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1268b36f64bf|cells=13#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1268b36f64bf|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1268b36f64bf|cells=1#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": -51.553
+    },
+    "health": null
+   },
+   "1273297333ef|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1273297333ef|cells=6#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1273297333ef|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "127b99faf912|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "128016f45278|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 370.59,
+     "span_days": 228
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12bd523cd9e2|cells=3#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -3.335,
+     "span_days": 369
+    },
+    "season": {
+     "pairs": 16,
+     "pct_per_year": -5.834
+    },
+    "health": null
+   },
+   "12c4ad7e699d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12c4ad7e699d|cells=6#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12c4ad7e699d|cells=6#2": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12c4ad7e699d|cells=6#3": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -70.278,
+     "span_days": 218
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12da0461e9bc|cells=2#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12da0461e9bc|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "12f7e24675f0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -10.878,
+     "span_days": 545
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": -42.224
+    },
+    "health": null
+   },
+   "133df8c7976d|cells=3#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 44.11
+    },
+    "health": null
+   },
+   "133df8c7976d|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "133df8c7976d|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "136e87af1975|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 38.947
+    },
+    "health": null
+   },
+   "136e87af1975|cells=1#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "136e87af1975|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "136e87af1975|cells=3#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "136e87af1975|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "136ea9bdd4e5|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 1,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "136ea9bdd4e5|sn=03ac674216#1": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -10.472,
+     "span_days": 235
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 7,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "138d53a7f9c4|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 463.471,
+     "span_days": 421
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 18.815
+    },
+    "health": null
+   },
+   "13963f3cad10|cells=2#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13963f3cad10|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13963f3cad10|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1396fa2b5de7|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 22.915,
+     "span_days": 263
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13c05440b73a|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13d9cbe50936|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13d9cbe50936|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13d9cbe50936|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13dfec27c33d|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 0.0,
+     "span_days": 942
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": -19.867
+    },
+    "health": {
+     "logs_with_r": 8,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "13eccdf110c5|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13eccdf110c5|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13eccdf110c5|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13eccdf110c5|cells=7#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "13f06615eefa|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14183159603f|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 30.246,
+     "span_days": 691
+    },
+    "season": {
+     "pairs": 5,
+     "pct_per_year": -58.446
+    },
+    "health": null
+   },
+   "142308ba730c|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "142308ba730c|cells=14#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14351b2b37de|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14351b2b37de|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "144ce50448ac|cells=8#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -59.971,
+     "span_days": 237
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "146ed139a41f|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -18.703,
+     "span_days": 274
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "148653a471ce|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "148653a471ce|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "148653a471ce|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14bd35d5b641|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14c41c6d0f6f|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14d2e1e0963a|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14e4373663eb|cells=3#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14e4373663eb|cells=3#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14e4373663eb|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 40.871,
+     "span_days": 594
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14e50523aadc|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 0,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14e50523aadc|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14eed0d9ca23|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 106.209,
+     "span_days": 196
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "14f1c1610bbe|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 0.0,
+     "span_days": 416
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 5.47
+    },
+    "health": null
+   },
+   "14f1c1610bbe|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1533a3d3e06e|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1533a3d3e06e|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "153d241765f5|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "153d241765f5|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "153df8cb64e5|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -67.579,
+     "span_days": 252
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1573531362d9|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1573531362d9|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "157393b6c015|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": -2.358,
+     "span_days": 497
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15923f846772|cells=14#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": -57.036,
+     "span_days": 535
+    },
+    "season": {
+     "pairs": 7,
+     "pct_per_year": -54.94
+    },
+    "health": null
+   },
+   "15a00bf8842d|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15a00bf8842d|cells=4#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15a00bf8842d|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15b0ed5976b3|cells=12#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 20,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15b0ed5976b3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15bd5dcdbbe3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -12.386,
+     "span_days": 582
+    },
+    "season": {
+     "pairs": 9,
+     "pct_per_year": 8.795
+    },
+    "health": null
+   },
+   "15c29e6d9973|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15c29e6d9973|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -45.2,
+     "span_days": 250
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15c29e6d9973|cells=4#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15cac56c1db3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15cac56c1db3|cells=1#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15f6762d9588|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15f6762d9588|cells=4#1": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "15f6762d9588|cells=4#2": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1626285c48ae|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1626285c48ae|cells=12#1": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 775.186
+    },
+    "health": null
+   },
+   "162db6bc81a0|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "162db6bc81a0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1637ed4248da|cells=1#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 11.64,
+     "span_days": 377
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 12.035
+    },
+    "health": null
+   },
+   "1656ff5a207c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1656ff5a207c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1656ff5a207c|cells=7#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1662df22cd4f|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "167bb9a6239f|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "167bb9a6239f|sn=6b86b273ff#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 26,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 5,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "167bb9a6239f|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "169802b63b51|cells=13#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "169802b63b51|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "16f2dfca9258|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "16f90aff6c1a|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 2,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "16f90aff6c1a|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "16faaaf37f5f|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 50.2,
+     "span_days": 212
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "16faaaf37f5f|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1757fa618eb3|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": 11.243,
+     "span_days": 233
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17a46cf2d548|cells=2#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17a46cf2d548|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=1#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=1#2": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=1#3": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=1#4": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d04787f0a9|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "17d791b9a16a|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1872f2f5bcf0|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1897a2d90d04|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "18e021e9bacb|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "18edc4f93b18|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "18edc4f93b18|cells=13#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "18edc4f93b18|cells=12#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 82,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "18fecebcc990|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "193a24436f92|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1946ecb82ba4|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -20.217,
+     "span_days": 297
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1946ecb82ba4|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "196fd4b9a7be|cells=4#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "196fd4b9a7be|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "196fd4b9a7be|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "197264dfc89c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "197264dfc89c|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "197264dfc89c|cells=6#2": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "197264dfc89c|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "197264dfc89c|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "199af611caf6|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "199af611caf6|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "199af611caf6|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "19b17373c02a|cells=8#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "19c53657c131|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a44f4a58142|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a44f4a58142|cells=12#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a561444e76f|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a561444e76f|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": -94.08,
+     "span_days": 220
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6a49ae1cac|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6a49ae1cac|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6c5cc2fc96|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6c5cc2fc96|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6c5cc2fc96|cells=12#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6c5cc2fc96|cells=12#2": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1a6c5cc2fc96|cells=1#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1abb892e5d50|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": null,
+     "span_days": 23,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1acc38703d91|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1acc38703d91|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ad099060bee|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ad9d4a8db95|cells=4#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 0.0,
+     "span_days": 1041
+    },
+    "season": {
+     "pairs": 9,
+     "pct_per_year": 0.0
+    },
+    "health": null
+   },
+   "1b4f4783cc8d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 0.0,
+     "span_days": 299
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b5b7f060787|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b5b7f060787|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b5b7f060787|cells=6#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b5b7f060787|cells=6#3": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b5b7f060787|cells=6#4": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b6995fbaffb|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b6995fbaffb|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b89b34ba189|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b89b34ba189|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b8a9f7fda54|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b90b73052cc|cells=1#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 51,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b9234dcbbed|cells=3#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -37.298,
+     "span_days": 199
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b9dfcf88885|cells=4#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b9dfcf88885|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1b9dfcf88885|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ba8d7990740|sn=6b86b273ff#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 0,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "1ba8d7990740|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1baf23f7dcb8|cells=4#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": null,
+     "span_days": 92,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1baf23f7dcb8|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bbdb0b9d1f3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bbe7d99a1d8|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bbe7d99a1d8|cells=6#1": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 0.0,
+     "span_days": 205
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bbf4cc3dc1b|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bdb7d0211b2|cells=6#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": null,
+     "span_days": 101,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bdb7d0211b2|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bf6260f55be|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bf6260f55be|cells=6#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bfbf8def0aa|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1bfbf8def0aa|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1c4aad633bb2|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1c504a05d80a|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1c504a05d80a|cells=3#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1c64c37d740d|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1c7bb68d4b0b|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1cb591917b36|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1cb591917b36|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1cb591917b36|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ccfbf0b11df|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ccfbf0b11df|cells=12#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1cd41ab7ab17|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 38.063,
+     "span_days": 242
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ce8f338cde8|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d169a8bcd58|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d169a8bcd58|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d169a8bcd58|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d169a8bcd58|sn=6b86b273ff#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 0,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "1d2ecc8d6260|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d2ecc8d6260|cells=6#1": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 56,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d2ecc8d6260|cells=6#2": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d2ecc8d6260|cells=6#3": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d2ecc8d6260|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d2ecc8d6260|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d5c6cb0217f|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d5c6cb0217f|cells=1#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": null,
+     "span_days": 7,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d5c6cb0217f|cells=1#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d6e5b42b13c|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d6e5b42b13c|cells=4#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1d6e5b42b13c|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1da8c7766a96|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1da8c7766a96|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1daf0ed3fcb2|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 0,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "1dc03135efec|cells=4#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": 115.35,
+     "span_days": 274
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1dedaf35f2b6|cells=4#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 2.941,
+     "span_days": 402
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1def0a426722|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 46.949,
+     "span_days": 276
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1e77b15453f0|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -16.413,
+     "span_days": 357
+    },
+    "season": {
+     "pairs": 4,
+     "pct_per_year": -12.129
+    },
+    "health": {
+     "logs_with_r": 10,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "1e9ca8635890|sn=03ac674216#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -6.839,
+     "span_days": 518
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": {
+     "logs_with_r": 10,
+     "r_vs_cycles": null,
+     "r_vs_cycles_n": 0,
+     "r_vs_soh": null,
+     "r_vs_soh_n": 0
+    }
+   },
+   "1ee3e6d8c9d2|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ee64e666c31|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ee64e666c31|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1ee64e666c31|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1effec8ba8b0|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": null,
+     "span_days": 104,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1f0b909e60da|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -10.055,
+     "span_days": 124
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1f0b909e60da|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1f1740fd3253|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -46.316,
+     "span_days": 202
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1f18b0171282|cells=4#0": {
+    "trend": {
+     "logs_with_r": 8,
+     "pct_per_year": -19.677,
+     "span_days": 511
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": -41.494
+    },
+    "health": null
+   },
+   "1f70248fa1f6|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1f76002588a5|cells=4#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 546.211,
+     "span_days": 1082
+    },
+    "season": {
+     "pairs": 5,
+     "pct_per_year": 2.412
+    },
+    "health": null
+   },
+   "1f7b55575aaf|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1fa597d4a0f6|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1fa597d4a0f6|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "1fca05e7cca4|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 3.289,
+     "span_days": 325
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "200432bc7d6f|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 0.0,
+     "span_days": 360
+    },
+    "season": {
+     "pairs": 14,
+     "pct_per_year": 227.736
+    },
+    "health": null
+   },
+   "2047434c92cd|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2047434c92cd|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "204fae2ea5b3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "204fae2ea5b3|cells=12#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "204fae2ea5b3|cells=12#1": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "207889590d25|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 65.93,
+     "span_days": 369
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 78.835
+    },
+    "health": null
+   },
+   "208eed5fa273|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "208eed5fa273|cells=12#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20937b4aa6d0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 78.738,
+     "span_days": 253
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "209532612bfd|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20bd2108e464|cells=3#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": 57.511,
+     "span_days": 994
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20bd2108e464|cells=4#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20c15ce555ed|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -62.415,
+     "span_days": 227
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20e8043ac29b|cells=6#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": -15.253,
+     "span_days": 322
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20ecd1799d16|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20fc39fb1509|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20fc39fb1509|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20fc39fb1509|cells=3#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "20fe922b254d|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": -11.471,
+     "span_days": 469
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 33.562
+    },
+    "health": null
+   },
+   "21012a526706|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "21012a526706|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "212d6224a4ad|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "212d6224a4ad|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "212d6224a4ad|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "213c047393d4|cells=14#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "213c047393d4|cells=6#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "213c047393d4|cells=3#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "213c047393d4|cells=7#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "214b1d2b302f|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "215329a69113|cells=4#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": -27.217,
+     "span_days": 261
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "215329a69113|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "21844bbcc693|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2195bbd7d7b1|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2195bbd7d7b1|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "21d19772b9d5|cells=6#0": {
+    "trend": {
+     "logs_with_r": 9,
+     "pct_per_year": 133.599,
+     "span_days": 301
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "21ed2854004b|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 21.213,
+     "span_days": 409
+    },
+    "season": {
+     "pairs": 6,
+     "pct_per_year": 21.213
+    },
+    "health": null
+   },
+   "2225371a895f|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2225371a895f|cells=1#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22527313cea3|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22527313cea3|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2269f69cf4d2|cells=12#0": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 1,
+     "pct_per_year": 69.219
+    },
+    "health": null
+   },
+   "2269f69cf4d2|cells=12#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2269f69cf4d2|cells=12#2": {
+    "trend": {
+     "logs_with_r": 4,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22766dc38df0|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22766dc38df0|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22766dc38df0|cells=12#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 38,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22a773f8dc04|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 2,
+     "pct_per_year": 55.263
+    },
+    "health": null
+   },
+   "22bf4c589713|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22e50d57a983|cells=4#0": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22e50d57a983|cells=6#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "22e50d57a983|cells=14#0": {
+    "trend": {
+     "logs_with_r": 6,
+     "pct_per_year": null,
+     "span_days": 89,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "230bf4512a4f|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "230bf4512a4f|cells=?#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "230bf4512a4f|cells=7#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231d0d8985bb|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231d0d8985bb|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231d0d8985bb|cells=12#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231d0d8985bb|cells=14#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 18,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231f3ed60595|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "231f3ed60595|cells=5#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23487b537a3e|cells=6#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2360b0b1bb11|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2360b0b1bb11|cells=4#1": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2360b0b1bb11|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2360ddbcd86e|cells=6#0": {
+    "trend": {
+     "logs_with_r": 2,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "237616f08238|cells=12#0": {
+    "trend": {
+     "logs_with_r": 10,
+     "pct_per_year": 2.734,
+     "span_days": 401
+    },
+    "season": {
+     "pairs": 10,
+     "pct_per_year": -33.401
+    },
+    "health": null
+   },
+   "239da6268668|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "239da6268668|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": null,
+     "span_days": 54,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23b7dc93773b|cells=3#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23b7dc93773b|cells=3#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23b7dc93773b|cells=4#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 263.933,
+     "span_days": 357
+    },
+    "season": {
+     "pairs": 6,
+     "pct_per_year": 1.756
+    },
+    "health": null
+   },
+   "23ca81feaaa3|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23ca81feaaa3|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23d8ff5ad4fa|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23d8ff5ad4fa|cells=4#1": {
+    "trend": {
+     "logs_with_r": 1,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23d8ff5ad4fa|cells=4#2": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23f44006f197|cells=6#0": {
+    "trend": {
+     "logs_with_r": 5,
+     "pct_per_year": null,
+     "span_days": 56,
+     "reason": "span too short"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "23f44006f197|cells=12#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "24019cd4876a|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "24019cd4876a|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "241922a3c24a|cells=?#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "242745f70cee|cells=4#0": {
+    "trend": {
+     "logs_with_r": 0,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "2428a2b55dfb|cells=6#0": {
+    "trend": {
+     "logs_with_r": 7,
+     "pct_per_year": 313.598,
+     "span_days": 188
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   },
+   "245763c4395a|cells=3#0": {
+    "trend": {
+     "logs_with_r": 3,
+     "pct_per_year": null,
+     "reason": "too few logs"
+    },
+    "season": {
+     "pairs": 0,
+     "pct_per_year": null
+    },
+    "health": null
+   }
+  }
+ },
+ "finished": "2026-12-09T19:53:27Z"
+}

@@ -1,0 +1,37 @@
+{
+ "dbinfo": {
+  "entries": 500917,
+  "eligible_logs": 250378
+ },
+ "vehicles": 31640,
+ "longitudinal": {
+  "n>=5,span>=30d": {
+   "vehicles": 6942,
+   "outside_pilot": 6514,
+   "logs": 174038
+  },
+  "n>=8,span>=90d": {
+   "vehicles": 3863,
+   "outside_pilot": 3622,
+   "logs": 132476
+  },
+  "n>=10,span>=180d": {
+   "vehicles": 2352,
+   "outside_pilot": 2204,
+   "logs": 99314
+  },
+  "n>=20,span>=365d": {
+   "vehicles": 756,
+   "outside_pilot": 706,
+   "logs": 54522
+  }
+ },
+ "eligible_vehicles": 2528,
+ "logs_planned": 24791,
+ "rule": {
+  "min_logs": 8,
+  "min_span_days": 180,
+  "per_vehicle": 10,
+  "pilot_partition_excluded": true
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "what": "Per-unit B1 trends of study B (Theil-Sen slope of ln R per cell against years, as % per year), binned. Source: the per_unit[*].trend.pct_per_year values of b/summary_b.json (122 units with a trend).",
+ "made": "2026-12-09, binned by hand from b/summary_b.json by AI agents working in MV2's name; descriptive, not part of the grade",
+ "checks": {
+  "units_with_trend": 122,
+  "rising": 50,
+  "falling": 63,
+  "exactly_zero": 9,
+  "median_pct_per_year": -2.167,
+  "note": "units, rising, falling and the median match b/grade_b.json and b/summary_b.json (B1: 122 units, 50 positive, 63 negative, median -2.167)"
+ },
+ "bins_pct_per_year": [
+  {"label": "-50 or below", "low": null, "high": -50, "units": 18},
+  {"label": "-50 to -20", "low": -50, "high": -20, "units": 17},
+  {"label": "-20 to -5", "low": -20, "high": -5, "units": 21},
+  {"label": "-5 to 0", "low": -5, "high": 0, "units": 7},
+  {"label": "exactly 0", "low": 0, "high": 0, "units": 9},
+  {"label": "0 to +5", "low": 0, "high": 5, "units": 6},
+  {"label": "+5 to +20", "low": 5, "high": 20, "units": 8},
+  {"label": "+20 to +50", "low": 20, "high": 50, "units": 16},
+  {"label": "+50 or above", "low": 50, "high": null, "units": 20}
+ ],
+ "derived": {
+  "beyond_20_pct_either_way": 71,
+  "beyond_50_pct_either_way": 38,
+  "within_20_pct": 51
+ },
+ "bin_rule": "low <= value < high, except: '-5 to 0' excludes 0, 'exactly 0' is value == 0, '0 to +5' excludes 0. No value lies exactly on -50, -20, -5, 5, 20 or 50.",
+ "by": "MV2 of Munim, Inc. (mv2@munimtech.com). CC BY 4.0."
+}
