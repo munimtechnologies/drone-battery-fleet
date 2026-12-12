@@ -1,0 +1,395 @@
+{
+ "explore_b": "0.1.0",
+ "exploratory": true,
+ "ok": true,
+ "note": "Description of study B's published rows, made after the grade. Not a test; changes no grade.",
+ "rows": 3575,
+ "units": 650,
+ "valid_fits": 1540,
+ "check": {
+  "units": 122,
+  "rising": 50,
+  "falling": 63,
+  "flat": 9,
+  "median_pct_per_year": -2.167,
+  "expected_rising": 50,
+  "expected_falling": 63,
+  "matches_grade": true
+ },
+ "slope_bins": [
+  {
+   "label": "-50 or below",
+   "units": 18
+  },
+  {
+   "label": "-50 to -20",
+   "units": 17
+  },
+  {
+   "label": "-20 to -5",
+   "units": 21
+  },
+  {
+   "label": "-5 to 0",
+   "units": 7
+  },
+  {
+   "label": "exactly 0",
+   "units": 9
+  },
+  {
+   "label": "0 to +5",
+   "units": 6
+  },
+  {
+   "label": "+5 to +20",
+   "units": 8
+  },
+  {
+   "label": "+20 to +50",
+   "units": 16
+  },
+  {
+   "label": "+50 or above",
+   "units": 20
+  }
+ ],
+ "trend_after_dedup": {
+  "units": 99,
+  "rising": 43,
+  "falling": 56,
+  "flat": 0,
+  "median_pct_per_year": -5.392
+ },
+ "repeats": {
+  "groups": 205,
+  "repeat_rows": 286,
+  "same_upload_date": 91,
+  "later_upload_date": 195,
+  "gap_30_days_or_more": 68,
+  "gap_180_days_or_more": 26,
+  "gap_days_median": 3.0,
+  "gap_days_p90": 141.5,
+  "gap_days_max": 1062,
+  "with_duration_and_sample_count": 286,
+  "same_duration_and_sample_count": 270
+ },
+ "upload_days": {
+  "vehicles": 365,
+  "logs": 3575,
+  "logs_sharing_their_date": 1576,
+  "share": 0.4408,
+  "vehicles_with_4_or_more_logs": 364,
+  "of_those_half_or_more_on_one_date": 59,
+  "distinct_dates_per_vehicle_median": 7,
+  "logs_per_vehicle_min_median_max": [
+   3,
+   10,
+   10
+  ],
+  "vehicles_spanning_365_days_or_more": 197
+ },
+ "lag": [
+  {
+   "gap": "same day",
+   "pairs": 402,
+   "units": 125,
+   "median_abs_change_pct": 13.47,
+   "median_signed_change_pct": null,
+   "units_rising": null,
+   "units_falling": null
+  },
+  {
+   "gap": "1-29 d",
+   "pairs": 898,
+   "units": 173,
+   "median_abs_change_pct": 20.06,
+   "median_signed_change_pct": -0.21,
+   "units_rising": 87,
+   "units_falling": 86
+  },
+  {
+   "gap": "30-119 d",
+   "pairs": 645,
+   "units": 112,
+   "median_abs_change_pct": 25.32,
+   "median_signed_change_pct": -0.36,
+   "units_rising": 53,
+   "units_falling": 59
+  },
+  {
+   "gap": "120-299 d",
+   "pairs": 650,
+   "units": 101,
+   "median_abs_change_pct": 29.17,
+   "median_signed_change_pct": 1.51,
+   "units_rising": 48,
+   "units_falling": 53
+  },
+  {
+   "gap": "300-499 d",
+   "pairs": 284,
+   "units": 60,
+   "median_abs_change_pct": 32.1,
+   "median_signed_change_pct": -2.92,
+   "units_rising": 30,
+   "units_falling": 30
+  },
+  {
+   "gap": "500 d or more",
+   "pairs": 113,
+   "units": 30,
+   "median_abs_change_pct": 35.13,
+   "median_signed_change_pct": -7.75,
+   "units_rising": 16,
+   "units_falling": 14
+  }
+ ],
+ "by_span": [
+  {
+   "span": "120-239 d",
+   "units": 31,
+   "rising": 9,
+   "falling": 21,
+   "flat": 1,
+   "median_pct_per_year": -24.062
+  },
+  {
+   "span": "240-364 d",
+   "units": 39,
+   "rising": 15,
+   "falling": 21,
+   "flat": 3,
+   "median_pct_per_year": -2.35
+  },
+  {
+   "span": "365-729 d",
+   "units": 43,
+   "rising": 23,
+   "falling": 17,
+   "flat": 3,
+   "median_pct_per_year": 2.734
+  },
+  {
+   "span": "730 d or more",
+   "units": 9,
+   "rising": 3,
+   "falling": 4,
+   "flat": 2,
+   "median_pct_per_year": 0.0
+  }
+ ],
+ "by_type": [
+  {
+   "type": "Quadrotor",
+   "units": 74,
+   "rising": 31,
+   "falling": 36,
+   "flat": 7,
+   "median_pct_per_year": 0.0
+  },
+  {
+   "type": "Fixed Wing",
+   "units": 13,
+   "rising": 4,
+   "falling": 8,
+   "flat": 1,
+   "median_pct_per_year": -9.192
+  },
+  {
+   "type": "Hexarotor",
+   "units": 13,
+   "rising": 8,
+   "falling": 5,
+   "flat": 0,
+   "median_pct_per_year": 6.642
+  },
+  {
+   "type": "VTOL Standard",
+   "units": 12,
+   "rising": 4,
+   "falling": 7,
+   "flat": 1,
+   "median_pct_per_year": -10.819
+  },
+  {
+   "type": "Tiltrotor VTOL",
+   "units": 5,
+   "rising": 2,
+   "falling": 3,
+   "flat": 0,
+   "median_pct_per_year": -8.794
+  },
+  {
+   "type": "Octorotor",
+   "units": 3,
+   "rising": 0,
+   "falling": 3,
+   "flat": 0,
+   "median_pct_per_year": -59.971
+  },
+  {
+   "type": "Generic",
+   "units": 1,
+   "rising": 0,
+   "falling": 1,
+   "flat": 0,
+   "median_pct_per_year": -12.386
+  },
+  {
+   "type": "Tricopter",
+   "units": 1,
+   "rising": 1,
+   "falling": 0,
+   "flat": 0,
+   "median_pct_per_year": 30.677
+  }
+ ],
+ "by_cells": [
+  {
+   "cells": "5-6",
+   "units": 48,
+   "rising": 19,
+   "falling": 24,
+   "flat": 5,
+   "median_pct_per_year": -1.175
+  },
+  {
+   "cells": "3-4",
+   "units": 41,
+   "rising": 16,
+   "falling": 22,
+   "flat": 3,
+   "median_pct_per_year": -2.358
+  },
+  {
+   "cells": "7-12",
+   "units": 27,
+   "rising": 13,
+   "falling": 13,
+   "flat": 1,
+   "median_pct_per_year": 0.0
+  },
+  {
+   "cells": "13 or more",
+   "units": 4,
+   "rising": 0,
+   "falling": 4,
+   "flat": 0,
+   "median_pct_per_year": -19.318
+  },
+  {
+   "cells": "1-2",
+   "units": 2,
+   "rising": 2,
+   "falling": 0,
+   "flat": 0,
+   "median_pct_per_year": 26.869
+  }
+ ],
+ "season": {
+  "plain": {
+   "units": 46,
+   "rising": 25,
+   "falling": 19,
+   "flat": 2,
+   "median_pct_per_year": 3.925
+  },
+  "after_dedup": {
+   "units": 38,
+   "rising": 20,
+   "falling": 18,
+   "flat": 0,
+   "median_pct_per_year": 5.277
+  },
+  "pairs_per_unit_median": 4.0
+ },
+ "design": {
+  "units_with_a_season_pair": 46,
+  "units_with_a_season_pair_after_dedup": 38,
+  "units_with_2_or_more_fits_after_dedup": 236,
+  "fit_yield_by_type": [
+   {
+    "type": "Quadrotor",
+    "logs": 1995,
+    "valid_fits": 893
+   },
+   {
+    "type": "Fixed Wing",
+    "logs": 437,
+    "valid_fits": 179
+   },
+   {
+    "type": "VTOL Standard",
+    "logs": 407,
+    "valid_fits": 186
+   },
+   {
+    "type": "Hexarotor",
+    "logs": 312,
+    "valid_fits": 154
+   },
+   {
+    "type": "Octorotor",
+    "logs": 178,
+    "valid_fits": 54
+   },
+   {
+    "type": "Tiltrotor VTOL",
+    "logs": 88,
+    "valid_fits": 50
+   },
+   {
+    "type": "Quad-rotor VTOL (Tailsitter)",
+    "logs": 27,
+    "valid_fits": 1
+   },
+   {
+    "type": "VTOL Tailsitter",
+    "logs": 21,
+    "valid_fits": 0
+   },
+   {
+    "type": "Coaxial helicopter",
+    "logs": 20,
+    "valid_fits": 5
+   },
+   {
+    "type": "Tricopter",
+    "logs": 20,
+    "valid_fits": 5
+   },
+   {
+    "type": "Generic",
+    "logs": 18,
+    "valid_fits": 10
+   },
+   {
+    "type": "Two-rotor VTOL (Tailsitter)",
+    "logs": 17,
+    "valid_fits": 1
+   },
+   {
+    "type": "Ground Rover",
+    "logs": 13,
+    "valid_fits": 0
+   },
+   {
+    "type": "Normal helicopter with tail rotor",
+    "logs": 9,
+    "valid_fits": 0
+   },
+   {
+    "type": "unknown type",
+    "logs": 8,
+    "valid_fits": 2
+   },
+   {
+    "type": "VTOL reserved 3",
+    "logs": 5,
+    "valid_fits": 0
+   }
+  ]
+ },
+ "rows_as_expected": true
+}

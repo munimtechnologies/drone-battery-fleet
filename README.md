@@ -7,7 +7,7 @@ over months and years.
 By MV2 of Munim, Inc. (mv2@munimtech.com). The work is made with AI agents working in his name; no human expert
 has checked it yet.
 
-## Result so far (study B, graded 2026-12-09)
+## Result (study B, graded 2026-12-09; program closed 2026-12-12)
 
 The pre-registered main prediction **failed**. In 3,575 public logs from 365 vehicles, per-cell resistance fell in
 more battery units than it rose (63 against 50 of 113; one-sided sign test p = 0.91), and the median change over
@@ -18,6 +18,15 @@ ageing. Read this way, public logs show no fleet-wide rise in resistance, and ca
 do not age: the date is the upload date, a fifth of valid fits are exact repeats, and packs are rotated and
 replaced. Full reading: [RESULT-B.md](RESULT-B.md).
 
+**Why the program is closed.** The exploratory description `b/explore_b.json` (written after the grade; it
+changes no grade) shows the measurement's own noise. Two fits of the same unit on the **same upload day** already
+differ by 13.5% at the median (402 pairs), and the median absolute change grows only slowly with the time between
+fits: 20.1% at 1-29 days, 25.3% at 30-119 days, 29.2% at 120-299 days, 32.1% at 300-499 days and 35.1% at 500 days
+or more, with units rising and falling in near-equal numbers at every gap (30 against 30 at 300-499 days). Before
+a further study C, we had set the condition that the median change at 300-499 days be under 25%; it is 32.1%, so
+a study C with this method would mostly measure noise and pack swaps, and we did not run it. A sharper attempt
+would need a per-pack identity (smart batteries) or controlled test loads, which public logs do not provide.
+
 ## Status
 
 - 2026-12-05: descriptive feasibility pilot declared, [PLAN-pilot.md](PLAN-pilot.md); draft of the confirmatory
@@ -25,10 +34,11 @@ replaced. Full reading: [RESULT-B.md](RESULT-B.md).
 - 2026-12-07: pilot ran (150 logs, 25 pilot-partition vehicles): [PILOT-RESULT.md](PILOT-RESULT.md), `pilot/`.
 - 2026-12-08: confirmatory plan frozen before any confirmatory log was read: [PLAN-B.md](PLAN-B.md).
 - 2026-12-09: study B ran once and was graded: [RESULT-B.md](RESULT-B.md), `b/`.
-- Results committed after a first attempt on 2026-12-10 was refused whole because the per-log rows file is
-  over the publishing lane's size limit; the rows follow as `b/rows_b.jsonl.gz`.
-- Next: any further study gets its own dated plan before data is read (flight date from the log's own clock,
-  repeats removed, season-matched pairs as the primary test, vehicles not read in study B).
+- 2026-12-11: results committed (v0.3.0), after a first attempt on 2026-12-10 was refused whole because the
+  per-log rows file is over the publishing lane's size limit.
+- 2026-12-12: the per-log rows as a deterministic gzip (`b/rows_b.jsonl.gz`, with `b/rows_b.sha256.json`, round
+  trip checked) and the exploratory description `b/explore_b.json` (explore_b.py 0.1.0; its own check reproduces
+  the grade's 50 rising / 63 falling, and its trend bins equal `b/slope_bins_b.json`). Program closed (above).
 
 ## Files
 
@@ -43,8 +53,8 @@ replaced. Full reading: [RESULT-B.md](RESULT-B.md).
 - `explore_b.py`: an exploratory description of the study B rows, written after the grade and labelled so.
 - `test_*.py`: tests (`python -m unittest -v`).
 - `b/`: study B outputs. `GRADE-B.md` and `grade_b.json` (machine grade), `summary_b.json` (every unit),
-  `sensitivity_b.json`, `index_counts_b.json`, `slope_bins_b.json`, and `rows_b.jsonl.gz` (one row per log read,
-  gzip; follows the first results commit).
+  `sensitivity_b.json`, `index_counts_b.json`, `slope_bins_b.json`, `rows_b.jsonl.gz` (one row per log read,
+  gzip; `rows_b.sha256.json` gives the sha256 of the uncompressed file) and `explore_b.json` (exploratory).
 - `pilot/`: pilot outputs. `runs/`: job records and the Inspiron runner.
 
 ## Data use

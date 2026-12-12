@@ -1,0 +1,9 @@
+{
+  "file": "rows_b.jsonl",
+  "bytes": 2741118,
+  "lines": 3575,
+  "sha256": "1e8ebe19b84b1427e97dcb9892e451a9de60a084b2b419055ad22baa918f4a19",
+  "gz_bytes": 214849,
+  "gz_sha256": "5a6bd36b8d70f117ead185d64d812920fb06b22dc29b724cee68e71da495daa8",
+  "roundtrip_ok": true
+}
