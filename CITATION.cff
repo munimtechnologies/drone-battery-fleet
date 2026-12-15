@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Public drone logs show no rise in battery resistance over time"
+abstract: "In 3,575 public PX4 flight logs from 365 drones, battery resistance fell in more battery units than it rose (63 against 50), so our pre-registered prediction of a rise failed. The per-unit trends are too scattered for this method to see ageing. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/drone-battery-fleet"
+url: "https://www.munimtech.com/research/drone-battery-resistance-no-rise-in-public-logs"
+keywords:
+  - "Engineering"
+  - "Negative result"
+  - "Pre-registered"
+references:
+  - type: article
+    title: "Public drone logs show no rise in battery resistance over time"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/drone-battery-resistance-no-rise-in-public-logs"
